@@ -12,7 +12,7 @@ catalogs:
     "@nuxt/kit": 4.7.1
     "@nuxt/schema": 4.7.1
     "@rspack/core": 2.3.4
-    "@types/node": 25.9.2
+    "@types/node": 26.6.11
     esbuild: 0.28.2
     oxfmt: 0.53.0
     oxlint: 1.74.0
