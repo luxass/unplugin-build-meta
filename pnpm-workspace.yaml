@@ -32,7 +32,7 @@ catalogs:
     "@rspack/dev-server": 2.2.3
 
   prod:
-    git-url-parse: 16.1.0
+    git-url-parse: 17.0.0
     simple-git: 3.36.0
     unplugin: 3.7.0
 
